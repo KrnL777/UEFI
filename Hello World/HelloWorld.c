@@ -16,5 +16,5 @@ UefiMain( // UEFI app entry point
 )
 {
     Print(L"Hello World By UEFI :)\n"); // Prints the message to the UEFI console.
-    return EFI_SUCCESS; // firmware success
+    return EFI_SUCCESS; // Returns success to the firmware.
 }
