@@ -1,1 +1,37 @@
 # UEFI
+
+## Project List
+
+> - Hello World
+> - Keyboard Echo
+> - Firmware Version Viewer
+> - On-Screen Clock
+> - Text Menu
+> - Memory Map Lister
+> - Pixel and Rectangle Drawing
+> - BMP Image Viewer
+> - Custom Calculator
+> - Snake or Pong Game
+> - Disk File Lister
+> - Text File Reader
+> - NVRAM Variable Reader
+> - PCI Device Lister
+> - ACPI Table Reader
+> - Mouse Cursor
+> - Custom UEFI Shell
+> - EFI Chainloader
+> - Basic Networking (Ping/HTTP)
+> - Mini Bootloader with Kernel Loader
+
+## Setup
+
+> - QEMU
+> - OVMF
+> - EDK II
+
+
+## Resources
+> - https://uefi.org/specs/UEFI/2.10/
+> - https://uefi.org/specs/PI/1.9/V2_Overview.html
+> - https://www.tianocore.org/tianocore-wiki.github.io/development/tutorials-howto/how_to_run_ovmf.html
+> - https://github.com/tianocore/edk2
