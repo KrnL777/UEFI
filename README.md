@@ -2,8 +2,8 @@
 
 ## Project List
 
-> - Hello World
-> - Keyboard Echo
+> - [Hello World](https://github.com/KrnL777/UEFI/tree/main/Hello%20World)
+> - [Keyboard Echo](https://github.com/KrnL777/UEFI/tree/main/Keyboard%20Echo)
 > - Firmware Version Viewer
 > - On-Screen Clock
 > - Text Menu
