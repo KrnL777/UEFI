@@ -11,8 +11,8 @@
 > - [Hello World](https://github.com/KrnL777/UEFI/tree/main/Hello%20World)
 > - [Keyboard Echo](https://github.com/KrnL777/UEFI/tree/main/Keyboard%20Echo)
 > - [Firmware Version Viewer](https://github.com/KrnL777/UEFI/tree/main/Firmware%20Version%20Viewer)
-> - On-Screen Clock
-> - Text Menu
+> - [On-Screen Clock](https://github.com/KrnL777/UEFI/tree/main/On-Screen%20Clock)
+> - [Text Menu](https://github.com/KrnL777/UEFI/tree/main/Text%20Menu)
 > - Memory Map Lister
 > - Pixel and Rectangle Drawing
 > - BMP Image Viewer
