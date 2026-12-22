@@ -1,5 +1,11 @@
 # UEFI
 
+![Language](https://img.shields.io/badge/Language-C-blue)
+![Firmware](https://img.shields.io/badge/Firmware-UEFI-purple)
+![Framework](https://img.shields.io/badge/Framework-EDK%20II-orange)
+![Emulator](https://img.shields.io/badge/Emulator-QEMU-red)
+![License](https://img.shields.io/badge/License-MIT-green)
+
 ## Project List
 
 > - [Hello World](https://github.com/KrnL777/UEFI/tree/main/Hello%20World)
