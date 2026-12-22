@@ -10,7 +10,7 @@
 
 > - [Hello World](https://github.com/KrnL777/UEFI/tree/main/Hello%20World)
 > - [Keyboard Echo](https://github.com/KrnL777/UEFI/tree/main/Keyboard%20Echo)
-> - Firmware Version Viewer
+> - [Firmware Version Viewer](https://github.com/KrnL777/UEFI/tree/main/Firmware%20Version%20Viewer)
 > - On-Screen Clock
 > - Text Menu
 > - Memory Map Lister
