@@ -1,0 +1,18 @@
+[Defines]
+  INF_VERSION    = 0x00010005
+  BASE_NAME      = MemoryMapLister
+  FILE_GUID      = 7B348583-AE9D-4877-94F0-3BA0C75A2D4B
+  MODULE_TYPE    = UEFI_APPLICATION
+  VERSION_STRING = 1.0
+  ENTRY_POINT    = UefiMain
+
+[Sources]
+  MemoryMapLister.c
+
+[Packages]
+  MdePkg/MdePkg.dec
+
+[LibraryClasses]
+  UefiApplicationEntryPoint
+  UefiLib
+  PrintLib
