@@ -13,8 +13,8 @@
 > - [Firmware Version Viewer](https://github.com/KrnL777/UEFI/tree/main/Firmware%20Version%20Viewer)
 > - [On-Screen Clock](https://github.com/KrnL777/UEFI/tree/main/On-Screen%20Clock)
 > - [Text Menu](https://github.com/KrnL777/UEFI/tree/main/Text%20Menu)
-> - Memory Map Lister
-> - Pixel and Rectangle Drawing
+> - [Memory Map Listeru](https://github.com/KrnL777/UEFI/tree/main/Memory%20Map%20Lister)
+> - [Pixel and Rectangle Drawingu](https://github.com/KrnL777/UEFI/tree/main/Pixel%20and%20Rectangle%20Drawing)
 > - BMP Image Viewer
 > - Custom Calculator
 > - Snake or Pong Game
