@@ -15,8 +15,8 @@
 > - [Text Menu](https://github.com/KrnL777/UEFI/tree/main/Text%20Menu)
 > - [Memory Map Listeru](https://github.com/KrnL777/UEFI/tree/main/Memory%20Map%20Lister)
 > - [Pixel and Rectangle Drawingu](https://github.com/KrnL777/UEFI/tree/main/Pixel%20and%20Rectangle%20Drawing)
-> - BMP Image Viewer
-> - Custom Calculator
+> - [BMP Image Viewer](https://github.com/KrnL777/UEFI/tree/main/BMP%20Image%20Viewer)
+> - [Custom Calculator](https://github.com/KrnL777/UEFI/tree/main/Custom%20Calculator)
 > - Snake or Pong Game
 > - Disk File Lister
 > - Text File Reader
