@@ -23,7 +23,7 @@
 > - NVRAM Variable Reader
 > - PCI Device Lister
 > - ACPI Table Reader
-> - Mouse Cursor
+> - [Mouse Cursor](https://github.com/KrnL777/UEFI/tree/main/Mouse%20Cursor)
 > - Custom UEFI Shell
 > - EFI Chainloader
 > - Basic Networking (Ping/HTTP)
