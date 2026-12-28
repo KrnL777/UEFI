@@ -21,7 +21,7 @@
 > - [Disk File Lister](https://github.com/KrnL777/UEFI/tree/main/Disk%20File%20Lister)
 > - [Text File Reader](https://github.com/KrnL777/UEFI/tree/main/Text%20Menu)
 > - [NVRAM Variable Reader](https://github.com/KrnL777/UEFI/tree/main/NVRAM%20Variable%20Reader)
-> - PCI Device Lister
+> - [PCI Device Lister](https://github.com/KrnL777/UEFI/tree/main/PCI%20Device%20Lister)
 > - ACPI Table Reader
 > - [Mouse Cursor](https://github.com/KrnL777/UEFI/tree/main/Mouse%20Cursor)
 > - Custom UEFI Shell
