@@ -19,7 +19,7 @@
 > - [Custom Calculator](https://github.com/KrnL777/UEFI/tree/main/Custom%20Calculator)
 > - Snake or Pong Game
 > - [Disk File Lister](https://github.com/KrnL777/UEFI/tree/main/Disk%20File%20Lister)
-> - Text File Reader
+> - [Text File Reader](https://github.com/KrnL777/UEFI/tree/main/Text%20Menu)
 > - NVRAM Variable Reader
 > - PCI Device Lister
 > - ACPI Table Reader
