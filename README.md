@@ -20,7 +20,7 @@
 > - Snake or Pong Game
 > - [Disk File Lister](https://github.com/KrnL777/UEFI/tree/main/Disk%20File%20Lister)
 > - [Text File Reader](https://github.com/KrnL777/UEFI/tree/main/Text%20Menu)
-> - NVRAM Variable Reader
+> - [NVRAM Variable Reader](https://github.com/KrnL777/UEFI/tree/main/NVRAM%20Variable%20Reader)
 > - PCI Device Lister
 > - ACPI Table Reader
 > - [Mouse Cursor](https://github.com/KrnL777/UEFI/tree/main/Mouse%20Cursor)
