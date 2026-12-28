@@ -17,7 +17,7 @@
 > - [Pixel and Rectangle Drawingu](https://github.com/KrnL777/UEFI/tree/main/Pixel%20and%20Rectangle%20Drawing)
 > - [BMP Image Viewer](https://github.com/KrnL777/UEFI/tree/main/BMP%20Image%20Viewer)
 > - [Custom Calculator](https://github.com/KrnL777/UEFI/tree/main/Custom%20Calculator)
-> - Snake or Pong Game
+> - Snake and Pong Game
 > - [Disk File Lister](https://github.com/KrnL777/UEFI/tree/main/Disk%20File%20Lister)
 > - [Text File Reader](https://github.com/KrnL777/UEFI/tree/main/Text%20Menu)
 > - [NVRAM Variable Reader](https://github.com/KrnL777/UEFI/tree/main/NVRAM%20Variable%20Reader)
